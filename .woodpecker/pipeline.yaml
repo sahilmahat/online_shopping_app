@@ -1,9 +1,14 @@
 steps:
+  build:
+    image: alpine
+    commands:
+      - echo "Build step running"
+      - date
+
   test:
     image: alpine
     commands:
-      - echo "Woodpecker CI working"
-      - uname -a
+      - echo "Running tests"
 
 when:
   event: push
