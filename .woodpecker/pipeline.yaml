@@ -1,0 +1,7 @@
+steps:
+  test:
+    image: alpine
+    commands:
+      - echo "Woodpecker is working"
+      - uname -a
+      - date
