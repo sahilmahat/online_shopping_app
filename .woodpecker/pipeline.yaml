@@ -1,5 +1,6 @@
 steps:
   test:
+    branch: main
     image: alpine
     commands:
       - echo "Woodpecker is working"
