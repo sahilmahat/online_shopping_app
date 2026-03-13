@@ -1,8 +1,9 @@
 steps:
   test:
-    branch: main
     image: alpine
     commands:
-      - echo "Woodpecker is working"
+      - echo "Woodpecker CI working"
       - uname -a
-      - date
+
+when:
+  event: push
